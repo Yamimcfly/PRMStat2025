@@ -1,0 +1,8 @@
+{
+  "db_type": "postgresql",
+  "host": "ep-lingering-cloud-a8q2e2ap-pooler.eastus2.azure.neon.tech",
+  "port": 5432,
+  "database": "neondb",
+  "user": "neondb_owner",
+  "password": "npg_mDGJb4tTr2he"
+}

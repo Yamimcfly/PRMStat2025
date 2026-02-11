@@ -1,0 +1,45 @@
+  "category_mappings": {
+    "WCMP": ["WCHC"],
+    "MAAS": ["DPNA"],
+    "WCHC": [],
+    "WCHR": [],
+    "WCHS": []
+  },
+{
+  "excel_columns": [
+    "Operation Date", "Request ID", "Passenger ID", "Passenger Name", "PNR", "SSR Code", "Planned / Adhoc", "Arr/Con/Dep", "Request Airline", "Flight Number", "Destination", "3letterDest",
+    "BLND", "DEAF", "Upax NoShow", "DPNA", "MAAS", "MEDA", "PRBCAR D", "PRBCAR S", "STCR", "WCBD", "WCBW", "WCHC", "WCHR", "WCHS", "WCLB", "WCMP"
+  ],
+  "column_comments": {
+      "wch_categories": [
+        "WCHC", "WCHR", "WCHS"
+      ],
+    "Operation Date": "Datum der Operation (Flug, Service etc.)",
+    "Passenger ID": "Eindeutige Passagier-ID",
+    "Passenger Name": "Name des Passagiers",
+    "PNR": "Passenger Name Record (Buchungsnummer)",
+    "SSR Code": "Special Service Request Code",
+    "Planned / Adhoc": "Geplant oder Ad-hoc Service",
+    "Arr/Con/Dep": "Ankunft, Transit oder Abflug",
+    "Request Airline": "Angefragte Airline",
+    "Flight Number": "Flugnummer",
+    "Destination": "Zielflughafen oder Zielort",
+    "3letterDest": "Dreistelliger IATA-Code des Zielflughafens",
+    "BLND": "Blind Passenger",
+    "DEAF": "Deaf Passenger",
+    "Upax NoShow": "Unaccompanied Pax NoShow",
+    "DPNA": "Disabled Passenger Needing Assistance",
+    "MAAS": "Meet and Assist",
+    "MEDA": "Medical Assistance",
+    "PRBCAR D": "Passenger with Reduced Mobility (D)",
+    "PRBCAR S": "Passenger with Reduced Mobility (S)",
+    "STCR": "Stretcher Case",
+    "WCBD": "Wheelchair Battery Dry",
+    "WCBW": "Wheelchair Battery Wet",
+    "WCHC": "Wheelchair Completely Immobile",
+    "WCHR": "Wheelchair Ramp",
+    "WCHS": "Wheelchair Steps",
+    "WCLB": "Wheelchair Lift",
+    "WCMP": "Wheelchair Manual Powered"
+  }
+}

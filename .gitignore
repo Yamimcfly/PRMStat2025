@@ -1,0 +1,8 @@
+# .gitignore
+# Ignoriere Backup- und Testworld-Dateien sowie temporäre Datenbanken
+Backup/
+Testworld_Snapshot/
+*.db
+*.zip
+Excel Daten/Analyse_Output/
+__pycache__/

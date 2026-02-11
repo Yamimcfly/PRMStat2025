@@ -1,0 +1,9 @@
+# requirements.txt
+# Python libraries for PRMStat2025 GUI, Excel, SQL, and JSON handling
+psycopg2-binary
+pandas
+openpyxl
+tkinter
+sqlalchemy
+requests
+jsonschema
